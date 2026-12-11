@@ -1,0 +1,15 @@
+{
+  "verified_at": "2026-12-01",
+  "chars_per_minute": { "en": 900, "zh": 220 },
+  "interactive_calculator": "https://storyweave.cloud/en/tools/tts-api-cost-calculator",
+  "tiers": [
+    { "id": "gemini-flash-lite", "provider": "Google Gemini (OpenRouter)", "model": "Gemini 3.8 Flash Lite TTS", "billing_basis": "minutes", "usd_per_minute": 0.009 },
+    { "id": "gemini-flash", "provider": "Google Gemini (OpenRouter)", "model": "Gemini 3.8 Flash TTS", "billing_basis": "minutes", "usd_per_minute": 0.014 },
+    { "id": "qwen-plus", "provider": "Alibaba Cloud Qwen", "model": "Qwen-Audio 3.1 TTS Plus", "billing_basis": "chars", "usd_per_1k_chars": 0.03 },
+    { "id": "elevenlabs-flash", "provider": "ElevenLabs", "model": "Flash v2.5 / v4 Turbo", "billing_basis": "chars", "usd_per_1k_chars": 0.04 },
+    { "id": "minimax-turbo", "provider": "MiniMax", "model": "Speech 2.8 Turbo", "billing_basis": "chars", "usd_per_1k_chars": 0.06 },
+    { "id": "elevenlabs-v4", "provider": "ElevenLabs", "model": "Eleven v4 / Multilingual v2", "billing_basis": "chars", "usd_per_1k_chars": 0.08 },
+    { "id": "minimax-hd", "provider": "MiniMax", "model": "Speech 2.8 HD", "billing_basis": "chars", "usd_per_1k_chars": 0.10 },
+    { "id": "seed-audio", "provider": "ByteDance Seed (OpenRouter)", "model": "Seed Audio 1.0", "billing_basis": "minutes", "usd_per_minute": 0.15 }
+  ]
+}
